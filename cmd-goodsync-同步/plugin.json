@@ -1,0 +1,17 @@
+{
+  "name": "cmd-goodsync-同步",
+  "author": "Trae Assistant",
+  "version": "0.1.0",
+  "backends": ["all"],
+  "frontends": ["all"],
+  "disabledInPublish": false,
+  "minAppVersion": "3.2.0",
+  "displayName": {
+    "default": "cmd-goodsync-sync",
+    "zh_CN": "cmd-goodsync-同步"
+  },
+  "description": {
+    "default": "A topbar button to run GoodSync in visible terminal and optional restart.",
+    "zh_CN": "顶栏按钮在可见终端执行 GoodSync，同步完成后可选择重启思源。"
+  }
+}
